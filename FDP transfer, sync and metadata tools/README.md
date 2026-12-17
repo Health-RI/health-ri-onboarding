@@ -24,16 +24,6 @@ records (catalogues, datasets, distributions).
   Turtle files to an FDP.
 
 
-### Syncing edits after a transfer
-
-- **`review_sync_changes.py`** + **`fdp_sync_engine.py`** — interactive Streamlit app
-  that compares a catalogue across two FDPs, shows field-by-field differences, and
-  applies only the changes you approve to the target. Never deletes records, and only
-  ever creates one on explicit request. This is the current, recommended way to sync
-  edits (see `fdp_transfer_sop.md`, section 1a).
-- **`sync_fdp_edits_simple.ipynb`** — older notebook-based approach to the same task,
-  kept for reference; superseded by the app above.
-
 ### Reference PDFs
 
 - **`Create Dataset.pdf`, `Delete Dataset.pdf`** — walkthroughs of the FDP web UI for
