@@ -56,7 +56,7 @@ Two independent options, either or both:
 | Option | What it needs | What it does |
 |---|---|---|
 | **Push directly to this FDP** *(experimental)* | Your FDP email + password | Creates the catalogue (if new)/dataset/distribution(s) on the target FDP directly from the page |
-| **Push to the EU catalogue via HDAB-NL** *(experimental)* | An `X-API-Key` for `ap.hdab-nl.eu` — not self-service; ask Health-RI's HDAB-NL program (contact: Merlijn van Rijswijk, `info@health-ri.nl`) | Submits to the national dispatcher and polls until SUCCESS/FAILED, per the `Create Dataset.md` workflow |
+
 
 Otherwise, just use the **Download** buttons and push manually however you normally do.
 
@@ -75,4 +75,4 @@ Otherwise, just use the **Download** buttons and push manually however you norma
 | Fetch from FDP | Pulls one dataset (+ distributions where linked) from a live FDP by URL |
 | Generate & review RDF | Validates the form, builds the Turtle, shows the review + download boxes |
 | Copy Turtle & open validator | Clipboard + opens the SHACL validator in a new tab |
-| Push to FDP / Push to EU catalogue | Sends the generated record(s) live — both experimental, watch the log box for errors |
+| Push to FDP | Sends the generated record(s) live — both experimental, watch the log box for errors |
