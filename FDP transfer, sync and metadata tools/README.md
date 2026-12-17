@@ -1,8 +1,5 @@
 # FDP Transfer & Metadata Tools
 
-Tools for authoring, transferring, and syncing Health-RI FAIR Data Point (FDP) metadata
-records (catalogues, datasets, distributions).
-
 ## Contents
 
 ### Metadata authoring
