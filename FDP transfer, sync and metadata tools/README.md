@@ -24,11 +24,6 @@ records (catalogues, datasets, distributions).
   Turtle files to an FDP.
 
 
-### Reference PDFs
-
-- **`Create Dataset.pdf`, `Delete Dataset.pdf`** — walkthroughs of the FDP web UI for
-  creating/deleting a dataset record.
-
 ### Setup guides
 
 - **`how_to_run_transfer_fdp_notebook_for_the_first_time.md`** — one-time environment
