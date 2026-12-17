@@ -1,0 +1,58 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+@prefix dcatap: <http://data.europa.eu/r5r/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix healthdcatap: <http://healthdataportal.eu/ns/health#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dqv: <http://www.w3.org/ns/dqv#> .
+@prefix spdx: <http://spdx.org/rdf/terms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:uuid:3698af62-2159-4508-bcba-0941efaf3840>
+    a dcat:Distribution ;
+    dct:isPartOf <urn:uuid:90a4793c-2385-48b4-8e73-64136709d0c4> ;
+    dcat:accessURL <https://example.org/data/test-dataset.csv> ;
+    dcat:byteSize "2048576"^^xsd:integer ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
+    dct:license <https://definities.geostandaarden.nl/dcat-ap-nl/id/waardelijst/licenties/naamsvermelding40> ;
+    dct:rights <https://example.org/rights-statement> ;
+    dct:title "Full dataset (CSV export)" ;
+    dct:description "Complete dataset export in comma-separated values format." ;
+    dcat:downloadURL <https://example.org/data/test-dataset.csv> ;
+    foaf:page <https://example.org/data/test-dataset-readme.pdf> ;
+    dct:language <http://publications.europa.eu/resource/authority/language/ENG> ;
+    dct:conformsTo <https://example.org/schema/csv-schema-v1> ;
+    dcatap:applicableLegislation <http://data.europa.eu/eli/reg/2016/679/oj> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    spdx:checksum _:b0 ;
+    healthdcatap:retentionperiod _:b1 ;
+    dct:issued "2026-06-01T00:00:00Z"^^xsd:dateTime ;
+    dct:modified "2026-09-01T00:00:00Z"^^xsd:dateTime ;
+    adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> .
+
+_:b0
+    a spdx:Checksum ;
+    spdx:algorithm <http://spdx.org/rdf/terms#checksumAlgorithm_sha256> ;
+    spdx:checksumValue "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855" .
+
+_:b1
+    a dct:PeriodOfTime ;
+    dcat:startDate "2026-01-01T00:00:00Z"^^xsd:dateTime ;
+    dcat:endDate "2041-01-01T00:00:00Z"^^xsd:dateTime .
+
+<urn:uuid:32e7d2c0-e4cb-4c62-877b-c807b0dad7fa>
+    a dcat:Distribution ;
+    dct:isPartOf <urn:uuid:90a4793c-2385-48b4-8e73-64136709d0c4> ;
+    dcat:accessURL <https://example.org/api/test-dataset> ;
+    dcat:byteSize "512000"^^xsd:integer ;
+    dct:format <http://publications.europa.eu/resource/authority/file-type/JSON> ;
+    dct:license <https://definities.geostandaarden.nl/dcat-ap-nl/id/waardelijst/licenties/naamsvermelding40> ;
+    dct:rights <https://example.org/rights-statement> ;
+    dct:title "API access (JSON)" ;
+    adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
+    dcat:compressFormat <http://publications.europa.eu/resource/authority/file-type/ZIP> .
+
