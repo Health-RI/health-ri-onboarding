@@ -63,8 +63,3 @@ See `how_to_run_transfer_fdp_notebook_for_the_first_time.md` for one-time enviro
 setup, then `fdp_transfer_sop.md` for day-to-day use. The local virtual environment
 (`fdp-env/`) is not tracked in this repo — recreate it locally by following the setup
 guide.
-
-## Related
-
-`catalogue-kpi/` lives in this same folder but is a separate project (Health-RI
-catalogue KPI reporting) with its own git repository — it is not part of this repo.
