@@ -19,16 +19,10 @@ records (catalogues, datasets, distributions).
 - **`test_draft_prefilled.json`** — fully-populated sample draft for end-to-end testing
   of the metadata builder form.
 
-### Transferring records between FDPs
 
-- **`transfer_fdp_dataset_simple.ipynb`** — copy one dataset into a catalogue.
-- **`transfer_fdp_catalog_simple.ipynb`** — copy a whole catalogue and all its datasets.
-- **`transfer_fdp_datasets_from_excel_simple.ipynb`** — copy a list of datasets from a
-  spreadsheet (see `datasets_to_transfer_template.xlsx`).
 - **`push_metadata_to_fdp.ipynb`** — companion to the metadata builder; pushes exported
   Turtle files to an FDP.
-- **`datasets_to_transfer_template.xlsx`** — template spreadsheet for the Excel-driven
-  transfer notebook.
+
 
 ### Syncing edits after a transfer
 
