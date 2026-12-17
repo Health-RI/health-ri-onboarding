@@ -23,22 +23,3 @@ records (catalogues, datasets, distributions).
 - **`push_metadata_to_fdp.ipynb`** — companion to the metadata builder; pushes exported
   Turtle files to an FDP.
 
-
-### Setup guides
-
-- **`how_to_run_transfer_fdp_notebook_for_the_first_time.md`** — one-time environment
-  setup (Python, Jupyter, dependencies) for the notebooks in this repo.
-- **`fdp_transfer_sop.md`** — day-to-day guide once set up: which notebook/tool to use
-  for which task.
-
-> Note: the first-time setup guide currently references two notebooks
-> (`create_fdp_metadata.ipynb`, `create_fdp_metadata_v2.ipynb`) that are no longer in
-> this folder — they look to have been superseded by `metadata_builder.html`. Worth a
-> pass to update that guide.
-
-## Setup
-
-See `how_to_run_transfer_fdp_notebook_for_the_first_time.md` for one-time environment
-setup, then `fdp_transfer_sop.md` for day-to-day use. The local virtual environment
-(`fdp-env/`) is not tracked in this repo — recreate it locally by following the setup
-guide.
